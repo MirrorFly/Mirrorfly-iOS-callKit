@@ -1,24 +1,41 @@
-# MirrorFlyCallKit (Binary SPM)
+# MirrorFlyCallKit 2.0.0
 
-Binary-only Swift Package for MirrorFlyCallKit. No implementation source is included.
+Binary Swift package of the MirrorFly call SDK for iOS. No source code is included.
 
-## Add in Xcode
+## Requirements
 
-1. File → Add Package Dependencies
-2. Enter: `https://github.com/MirrorFly/Mirrorfly-iOS-callKit`
-3. Select version `1.0.2` or later
+- iOS 15 or later
+- Built with Xcode 26.2; use this version of Xcode or later
 
-## Import
+## Installation
 
-```swift
-import MirrorFlyCallKit
-```
+1. In Xcode choose File > Add Package Dependencies.
+2. Add this package and select the `MirrorFlyCallKit` product for your app target.
+3. `import MirrorFlyCallKit`
 
 ## Contents
 
-- `Framework/MirrorFlyCallKit.xcframework` — compiled SDK (no Swift sources)
-- `Framework/LiveKitWebRTC.xcframework` — WebRTC dependency
-- `Framework/RustLiveKitUniFFI.xcframework` — LiveKit UniFFI dependency
-- `Sources/MirrorFlyCallKitSupport/` — SPM linker shim only (no SDK implementation)
+| Framework | Version | Purpose |
+|---|---|---|
+| MirrorFlyCallKit | 2.0.0 | Call SDK |
+| Realm | 10.54.6 | Call log database |
+| RealmSwift | 10.54.6 | Call log database |
+| LiveKitWebRTC | 1.0 | WebRTC |
+| RustLiveKitUniFFI | - | Headers required by MirrorFlyCallKit |
 
-This package uses path-based binary targets so it works with **private** GitHub repositories.
+`xcframeworks/` holds the frameworks used by a local package. `zips/` holds the same frameworks
+compressed, for hosting on a server.
+
+## Checking the version
+
+```bash
+/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' \
+  xcframeworks/MirrorFlyCallKit.xcframework/ios-arm64/MirrorFlyCallKit.framework/Info.plist
+```
+
+## Note
+
+The package ships its own Realm and RealmSwift. Do not add another copy of Realm to the same app
+(through Swift Package Manager or CocoaPods).
+
+Third-party licenses are in the `LICENSE-*` and `NOTICE` files.
