@@ -1,4 +1,4 @@
-# MirrorFlyCallKit 2.0.0
+# MirrorFlyCallKit 2.0.1
 
 Binary Swift package of the MirrorFly call SDK for iOS. No source code is included.
 
@@ -17,7 +17,7 @@ Binary Swift package of the MirrorFly call SDK for iOS. No source code is includ
 
 | Framework | Version | Purpose |
 |---|---|---|
-| MirrorFlyCallKit | 2.0.0 | Call SDK |
+| MirrorFlyCallKit | 2.0.1 | Call SDK |
 | Realm | 10.54.6 | Call log database |
 | RealmSwift | 10.54.6 | Call log database |
 | LiveKitWebRTC | 1.0 | WebRTC |

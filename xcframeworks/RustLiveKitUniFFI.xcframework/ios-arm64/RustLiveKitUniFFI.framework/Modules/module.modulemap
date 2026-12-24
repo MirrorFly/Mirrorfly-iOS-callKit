@@ -1,0 +1,4 @@
+framework module RustLiveKitUniFFI {
+    header "RustLiveKitUniFFI.h"
+    export *
+}
