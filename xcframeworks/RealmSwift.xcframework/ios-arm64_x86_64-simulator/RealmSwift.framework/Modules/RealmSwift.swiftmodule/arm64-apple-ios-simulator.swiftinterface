@@ -931,6 +931,15 @@ extension RealmSwift.ResultsSection : RealmSwift.RealmSubscribable {
   #endif
 }
 @available(macOS 10.15, iOS 13.0, tvOS 13.0, watchOS 6.0, *)
+extension RealmSwift.RealmCollectionImpl {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func _observe<S>(_ keyPaths: [Swift.String]? = nil, on queue: Dispatch.DispatchQueue? = nil, _ subscriber: S) -> RealmSwift.NotificationToken where Self == S.Input, S : Combine.Subscriber
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func _observe<S>(_ keyPaths: [Swift.String]? = nil, _ subscriber: S) -> RealmSwift.NotificationToken where S : Combine.Subscriber, S.Input == ()
+  #endif
+}
+@available(macOS 10.15, iOS 13.0, tvOS 13.0, watchOS 6.0, *)
 extension RealmSwift.AnyRealmCollection : RealmSwift.RealmSubscribable {
 }
 @available(macOS 10.15, iOS 13.0, tvOS 13.0, watchOS 6.0, *)
@@ -1677,7 +1686,7 @@ extension RLMGeospatialCircle {
 }
 public func _name<T>(for keyPath: Swift.PartialKeyPath<T>) -> Swift.String where T : RLMObjectBase
 public func _name<O, T>(for keyPath: Swift.PartialKeyPath<T>) -> Swift.String where O : RLMObjectBase, O : RealmSwift.RealmCollectionValue, O : RealmSwift.ThreadConfined, T : RealmSwift.Projection<O>
-@frozen public struct LinkingObjects<Element> where Element : RLMObjectBase, Element : RealmSwift.RealmCollectionValue {
+@frozen public struct LinkingObjects<Element> : RealmSwift.RealmCollectionImpl where Element : RLMObjectBase, Element : RealmSwift.RealmCollectionValue {
   public init(fromType _: Element.Type, property propertyName: Swift.String)
   public var description: Swift.String {
     get
@@ -1686,6 +1695,10 @@ public func _name<O, T>(for keyPath: Swift.PartialKeyPath<T>) -> Swift.String wh
     get
   }
   public static func == (lhs: RealmSwift.LinkingObjects<Element>, rhs: RealmSwift.LinkingObjects<Element>) -> Swift.Bool
+  public init(collection: any RLMCollection)
+  public var collection: any RLMCollection {
+    get
+  }
   internal var propertyName: Swift.String
   internal var handle: RLMLinkingObjectsHandle?
   internal var lastAccessedNames: Foundation.NSMutableArray?
@@ -1696,7 +1709,10 @@ public func _name<O, T>(for keyPath: Swift.PartialKeyPath<T>) -> Swift.String wh
   public typealias Iterator = RealmSwift.RLMIterator<Element>
   public typealias SubSequence = Swift.Slice<RealmSwift.LinkingObjects<Element>>
 }
-@_inheritsConvenienceInitializers final public class List<Element> : RLMSwiftCollectionBase where Element : RealmSwift.RealmCollectionValue {
+@_inheritsConvenienceInitializers final public class List<Element> : RLMSwiftCollectionBase, RealmSwift.RealmCollectionImpl where Element : RealmSwift.RealmCollectionValue {
+  final public var collection: any RLMCollection {
+    get
+  }
   @objc override dynamic public init()
   @objc override dynamic public init(collection: any RLMCollection)
   final public subscript(position: Swift.Int) -> Element {
@@ -2109,7 +2125,10 @@ extension RLMMongoCollection {
   public func findOneAndDelete(filter: RealmSwift.Document) -> Combine.Future<RealmSwift.Document?, any Swift.Error>
   #endif
 }
-@_inheritsConvenienceInitializers final public class MutableSet<Element> : RLMSwiftCollectionBase where Element : RealmSwift.RealmCollectionValue {
+@_inheritsConvenienceInitializers final public class MutableSet<Element> : RLMSwiftCollectionBase, RealmSwift.RealmCollectionImpl where Element : RealmSwift.RealmCollectionValue {
+  final public var collection: any RLMCollection {
+    get
+  }
   @objc override dynamic public init()
   @objc override dynamic public init(collection: any RLMCollection)
   @nonobjc final public func value(forKey key: Swift.String) -> [Swift.AnyObject]
@@ -2236,6 +2255,14 @@ extension RealmSwift.Map {
   }
   #if compiler(>=5.3) && $NonescapableTypes
   public static func _rlmFromObjc(_ value: Any) -> Self?
+  #endif
+}
+extension RealmSwift.RealmCollectionImpl {
+  public var _rlmObjcValue: Any {
+    get
+  }
+  #if compiler(>=5.3) && $NonescapableTypes
+  public static func _rlmFromObjc(_ value: Any, insideOptional: Swift.Bool) -> Self?
   #endif
 }
 extension RealmSwift.LinkingObjects : RealmSwift._ObjcBridgeable {
@@ -3492,9 +3519,10 @@ extension RealmSwift.RealmCollection {
   public func sectioned<Key, O>(by keyPath: Swift.KeyPath<Self.Element, Key>, sortDescriptors: [RealmSwift.SortDescriptor]) -> RealmSwift.SectionedResults<Key, Self.Element> where Key : RealmSwift._Persistable, Key : Swift.Hashable, O : RLMObjectBase, O : RealmSwift.ThreadConfined, Self.Element : RealmSwift.Projection<O>
   public func sectioned<Key, O>(by block: @escaping (Self.Element) -> Key, sortDescriptors: [RealmSwift.SortDescriptor]) -> RealmSwift.SectionedResults<Key, Self.Element> where Key : RealmSwift._Persistable, Key : Swift.Hashable, O : RLMObjectBase, O : RealmSwift.ThreadConfined, Self.Element : RealmSwift.Projection<O>
 }
-@frozen public struct AnyRealmCollection<Element> where Element : RealmSwift.RealmCollectionValue {
-  internal let collection: any RLMCollection
+@frozen public struct AnyRealmCollection<Element> : RealmSwift.RealmCollectionImpl where Element : RealmSwift.RealmCollectionValue {
+  public let collection: any RLMCollection
   internal var lastAccessedNames: Foundation.NSMutableArray?
+  public init(collection: any RLMCollection)
   public init<C>(_ base: C) where Element == C.Element, C : RealmSwift.RealmCollection, C : RealmSwift._ObjcBridgeable
   public subscript(position: Swift.Int) -> Element {
     get
@@ -3572,6 +3600,80 @@ extension RealmSwift.MutableSet where Element : RLMObjectBase {
   final public var projectTo: RealmSwift.CollectionElementMapper<Element> {
     get
   }
+}
+public protocol RealmCollectionImpl : RealmSwift.RealmCollection where Self.Index == Swift.Int, Self.SubSequence == Swift.Slice<Self> {
+  var collection: any RLMCollection { get }
+  init(collection: any RLMCollection)
+}
+extension RealmSwift.RealmCollectionImpl {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public var realm: RealmSwift.Realm? {
+    get
+  }
+  #endif
+  public var isInvalidated: Swift.Bool {
+    get
+  }
+  public var count: Swift.Int {
+    get
+  }
+  public subscript(bounds: Swift.Range<Self.Index>) -> Self.SubSequence {
+    get
+  }
+  #if compiler(>=5.3) && $NonescapableTypes
+  public var first: Self.Element? {
+    get
+  }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public var last: Self.Element? {
+    get
+  }
+  #endif
+  public func objects(at indexes: Foundation.IndexSet) -> [Self.Element]
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func index(of object: Self.Element) -> Swift.Int?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func index(matching predicate: Foundation.NSPredicate) -> Swift.Int?
+  #endif
+  public func filter(_ predicate: Foundation.NSPredicate) -> RealmSwift.Results<Self.Element>
+  public func sorted<S>(by sortDescriptors: S) -> RealmSwift.Results<Self.Element> where S : Swift.Sequence, S.Element == RealmSwift.SortDescriptor
+  public func distinct<S>(by keyPaths: S) -> RealmSwift.Results<Self.Element> where S : Swift.Sequence, S.Element == Swift.String
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func min<T>(ofProperty property: Swift.String) -> T? where T : RealmSwift._HasPersistedType, T.PersistedType : RealmSwift.MinMaxType
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func max<T>(ofProperty property: Swift.String) -> T? where T : RealmSwift._HasPersistedType, T.PersistedType : RealmSwift.MinMaxType
+  #endif
+  public func sum<T>(ofProperty property: Swift.String) -> T where T : RealmSwift._HasPersistedType, T.PersistedType : RealmSwift.AddableType
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func average<T>(ofProperty property: Swift.String) -> T? where T : RealmSwift._HasPersistedType, T.PersistedType : RealmSwift.AddableType
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func value(forKey key: Swift.String) -> Any?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func value(forKeyPath keyPath: Swift.String) -> Any?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func setValue(_ value: Any?, forKey key: Swift.String)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func observe(keyPaths: [Swift.String]?, on queue: Dispatch.DispatchQueue?, _ block: @escaping (RealmSwift.RealmCollectionChange<Self>) -> Swift.Void) -> RealmSwift.NotificationToken
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @available(macOS 10.15, tvOS 13.0, iOS 13.0, watchOS 6.0, *)
+  public func observe<A>(keyPaths: [Swift.String]?, on actor: A, _isolation: isolated (any _Concurrency.Actor)? = #isolation, _ block: @escaping @Sendable (isolated A, RealmSwift.RealmCollectionChange<Self>) -> Swift.Void) async -> RealmSwift.NotificationToken where A : _Concurrency.Actor
+  #endif
+  public var isFrozen: Swift.Bool {
+    get
+  }
+  public func freeze() -> Self
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func thaw() -> Self?
+  #endif
+  public func sectioned<Key>(sortDescriptors: [RealmSwift.SortDescriptor], _ keyBlock: @escaping (Self.Element) -> Key) -> RealmSwift.SectionedResults<Key, Self.Element> where Key : RealmSwift._Persistable, Key : Swift.Hashable
 }
 public protocol OptionalProtocol {
   associatedtype Wrapped
@@ -3845,11 +3947,12 @@ extension RLMObjectBase : RealmSwift.KeypathSortable {
 }
 extension RealmSwift.Projection : RealmSwift.KeypathSortable {
 }
-@frozen public struct Results<Element> : Swift.Equatable where Element : RealmSwift.RealmCollectionValue {
-  internal let collection: any RLMCollection
+@frozen public struct Results<Element> : Swift.Equatable, RealmSwift.RealmCollectionImpl where Element : RealmSwift.RealmCollectionValue {
+  public let collection: any RLMCollection
   public var description: Swift.String {
     get
   }
+  public init(collection: any RLMCollection)
   public subscript(position: Swift.Int) -> Element {
     get
   }
@@ -3999,7 +4102,40 @@ extension RealmSwift.RealmSectionedResult where Self.Element : RLMObjectBase {
   public func observe<A>(keyPaths: [Swift.PartialKeyPath<Self.Element>], on actor: A, _isolation: isolated (any _Concurrency.Actor)? = #isolation, _ block: @escaping @Sendable (isolated A, RealmSwift.SectionedResultsChange<Self>) -> Swift.Void) async -> RealmSwift.NotificationToken where A : _Concurrency.Actor
   #endif
 }
-public struct SectionedResults<Key, SectionElement> where Key : RealmSwift._Persistable, Key : Swift.Hashable, SectionElement : RealmSwift.RealmCollectionValue {
+public protocol SectionedResultImpl : RealmSwift.RealmSectionedResult {
+  associatedtype Collection : RLMSectionedResult
+  var collection: Self.Collection { get set }
+  init(rlmSectionedResult: Self.Collection)
+}
+extension RealmSwift.SectionedResultImpl {
+  public var startIndex: Swift.Int {
+    get
+  }
+  public var endIndex: Swift.Int {
+    get
+  }
+  #if compiler(>=5.3) && $NonescapableTypes
+  public var realm: RealmSwift.Realm? {
+    get
+  }
+  #endif
+  public var isInvalidated: Swift.Bool {
+    get
+  }
+  public var isFrozen: Swift.Bool {
+    get
+  }
+  public func freeze() -> Self
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func thaw() -> Self?
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func observe(keyPaths: [Swift.String]?, on queue: Dispatch.DispatchQueue?, _ block: @escaping (RealmSwift.SectionedResultsChange<Self>) -> Swift.Void) -> RealmSwift.NotificationToken
+  #endif
+}
+public struct SectionedResults<Key, SectionElement> : RealmSwift.SectionedResultImpl where Key : RealmSwift._Persistable, Key : Swift.Hashable, SectionElement : RealmSwift.RealmCollectionValue {
+  public var collection: RLMSectionedResults<any RLMValue, any RLMValue>
+  public init(rlmSectionedResult: RLMSectionedResults<any RLMValue, any RLMValue>)
   public typealias Element = RealmSwift.ResultsSection<Key, SectionElement>
   public var allKeys: [Key] {
     get
@@ -4012,13 +4148,16 @@ public struct SectionedResults<Key, SectionElement> where Key : RealmSwift._Pers
   }
   public func makeIterator() -> RealmSwift.SectionedResultsIterator<Key, SectionElement>
   public static func == (lhs: RealmSwift.SectionedResults<Key, SectionElement>, rhs: RealmSwift.SectionedResults<Key, SectionElement>) -> Swift.Bool
+  public typealias Collection = RLMSectionedResults<any RLMValue, any RLMValue>
   public typealias Index = Swift.Int
   public typealias Indices = Swift.Range<Swift.Int>
   public typealias Iterator = RealmSwift.SectionedResultsIterator<Key, SectionElement>
   public typealias SubSequence = Swift.Slice<RealmSwift.SectionedResults<Key, SectionElement>>
 }
-public struct ResultsSection<Key, T> where Key : RealmSwift._Persistable, Key : Swift.Hashable, T : RealmSwift.RealmCollectionValue {
+public struct ResultsSection<Key, T> : RealmSwift.SectionedResultImpl where Key : RealmSwift._Persistable, Key : Swift.Hashable, T : RealmSwift.RealmCollectionValue {
   public typealias Element = T
+  public var collection: RLMSection<any RLMValue, any RLMValue>
+  public init(rlmSectionedResult: RLMSection<any RLMValue, any RLMValue>)
   public var key: Key {
     get
   }
@@ -4030,6 +4169,7 @@ public struct ResultsSection<Key, T> where Key : RealmSwift._Persistable, Key : 
   }
   public func makeIterator() -> RealmSwift.SectionIterator<RealmSwift.ResultsSection<Key, T>.Element>
   public static func == (lhs: RealmSwift.ResultsSection<Key, RealmSwift.ResultsSection<Key, T>.Element>, rhs: RealmSwift.ResultsSection<Key, RealmSwift.ResultsSection<Key, T>.Element>) -> Swift.Bool
+  public typealias Collection = RLMSection<any RLMValue, any RLMValue>
   public typealias Index = Swift.Int
   public typealias Indices = Swift.Range<Swift.Int>
   public typealias Iterator = RealmSwift.SectionIterator<RealmSwift.ResultsSection<Key, T>.Element>
@@ -4905,17 +5045,10 @@ extension Swift.Int64 : RealmSwift._PersistableInsideOptional {}
 extension Foundation.NSString : RealmSwift._RealmSchemaDiscoverable {}
 extension Foundation.NSData : RealmSwift._RealmSchemaDiscoverable {}
 extension Foundation.NSDate : RealmSwift._RealmSchemaDiscoverable {}
-extension RealmSwift.List : RealmSwift.RealmCollection {}
-extension RealmSwift.MutableSet : RealmSwift.RealmCollection {}
 extension RealmSwift.Map : RealmSwift._ObjcBridgeable {}
 extension RealmSwift.LinkingObjects : RealmSwift._RealmSchemaDiscoverable {}
-extension RealmSwift.LinkingObjects : RealmSwift.RealmCollection {}
-extension RealmSwift.Results : RealmSwift.RealmCollection {}
 extension RealmSwift.SectionedResults : RealmSwift._ObjcBridgeable {}
-extension RealmSwift.SectionedResults : RealmSwift.RealmSectionedResult {}
 extension RealmSwift.ResultsSection : RealmSwift._ObjcBridgeable {}
-extension RealmSwift.ResultsSection : RealmSwift.RealmSectionedResult {}
-extension RealmSwift.AnyRealmCollection : RealmSwift.RealmCollection {}
 @available(macOS 10.15, iOS 13.0, tvOS 13.0, watchOS 6.0, *)
 extension RealmSwift.ObservationSubscription : Swift.Sendable {}
 @available(macOS 10.15, iOS 13.0, tvOS 13.0, watchOS 6.0, *)

@@ -1,1 +1,4 @@
 Inspired by the implementation from https://github.com/react-native-webrtc/react-native-webrtc (MIT License). Rewritten in Swift.
+
+RealmSwift (Apache License 2.0, see LICENSE-Realm) is modified: the RealmCollectionImpl and
+SectionedResultImpl protocols, and the members that satisfy them, are declared public.

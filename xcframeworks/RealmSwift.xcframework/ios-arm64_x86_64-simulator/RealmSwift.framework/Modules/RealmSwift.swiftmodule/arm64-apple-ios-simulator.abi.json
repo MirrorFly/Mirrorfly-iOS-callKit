@@ -18018,6 +18018,84 @@
             "funcSelfKind": "NonMutating"
           },
           {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(collection:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "LinkingObjects",
+                "printedName": "RealmSwift.LinkingObjects<τ_0_0>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:10RealmSwift14LinkingObjectsV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "RLMCollection",
+                "printedName": "any Realm.RLMCollection",
+                "usr": "c:objc(pl)RLMCollection"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:10RealmSwift14LinkingObjectsV10collectionACyxGSo13RLMCollection_p_tcfc",
+            "mangledName": "$s10RealmSwift14LinkingObjectsV10collectionACyxGSo13RLMCollection_p_tcfc",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0 where τ_0_0 : Realm.RLMObjectBase, τ_0_0 : RealmSwift.RealmCollectionValue>",
+            "sugared_genericSig": "<Element where Element : Realm.RLMObjectBase, Element : RealmSwift.RealmCollectionValue>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "collection",
+            "printedName": "collection",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "RLMCollection",
+                "printedName": "any Realm.RLMCollection",
+                "usr": "c:objc(pl)RLMCollection"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10RealmSwift14LinkingObjectsV10collectionSo13RLMCollection_pvp",
+            "mangledName": "$s10RealmSwift14LinkingObjectsV10collectionSo13RLMCollection_pvp",
+            "moduleName": "RealmSwift",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RLMCollection",
+                    "printedName": "any Realm.RLMCollection",
+                    "usr": "c:objc(pl)RLMCollection"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RealmSwift14LinkingObjectsV10collectionSo13RLMCollection_pvg",
+                "mangledName": "$s10RealmSwift14LinkingObjectsV10collectionSo13RLMCollection_pvg",
+                "moduleName": "RealmSwift",
+                "genericSig": "<τ_0_0 where τ_0_0 : Realm.RLMObjectBase, τ_0_0 : RealmSwift.RealmCollectionValue>",
+                "sugared_genericSig": "<Element where Element : Realm.RLMObjectBase, Element : RealmSwift.RealmCollectionValue>",
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
             "kind": "Var",
             "name": "propertyName",
             "printedName": "propertyName",
@@ -18548,6 +18626,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "RealmCollectionImpl",
+            "printedName": "RealmCollectionImpl",
+            "usr": "s:10RealmSwift0A14CollectionImplP",
+            "mangledName": "$s10RealmSwift0A14CollectionImplP"
+          },
+          {
+            "kind": "Conformance",
             "name": "RealmCollection",
             "printedName": "RealmCollection",
             "usr": "s:10RealmSwift0A10CollectionP",
@@ -19036,6 +19121,52 @@
         "name": "List",
         "printedName": "List",
         "children": [
+          {
+            "kind": "Var",
+            "name": "collection",
+            "printedName": "collection",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "RLMCollection",
+                "printedName": "any Realm.RLMCollection",
+                "usr": "c:objc(pl)RLMCollection"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10RealmSwift4ListC10collectionSo13RLMCollection_pvp",
+            "mangledName": "$s10RealmSwift4ListC10collectionSo13RLMCollection_pvp",
+            "moduleName": "RealmSwift",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RLMCollection",
+                    "printedName": "any Realm.RLMCollection",
+                    "usr": "c:objc(pl)RLMCollection"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RealmSwift4ListC10collectionSo13RLMCollection_pvg",
+                "mangledName": "$s10RealmSwift4ListC10collectionSo13RLMCollection_pvg",
+                "moduleName": "RealmSwift",
+                "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.RealmCollectionValue>",
+                "sugared_genericSig": "<Element where Element : RealmSwift.RealmCollectionValue>",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
           {
             "kind": "Constructor",
             "name": "init",
@@ -20677,6 +20808,13 @@
           "Foundation.NSProxy"
         ],
         "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "RealmCollectionImpl",
+            "printedName": "RealmCollectionImpl",
+            "usr": "s:10RealmSwift0A14CollectionImplP",
+            "mangledName": "$s10RealmSwift0A14CollectionImplP"
+          },
           {
             "kind": "Conformance",
             "name": "Copyable",
@@ -25559,6 +25697,52 @@
         "printedName": "MutableSet",
         "children": [
           {
+            "kind": "Var",
+            "name": "collection",
+            "printedName": "collection",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "RLMCollection",
+                "printedName": "any Realm.RLMCollection",
+                "usr": "c:objc(pl)RLMCollection"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10RealmSwift10MutableSetC10collectionSo13RLMCollection_pvp",
+            "mangledName": "$s10RealmSwift10MutableSetC10collectionSo13RLMCollection_pvp",
+            "moduleName": "RealmSwift",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RLMCollection",
+                    "printedName": "any Realm.RLMCollection",
+                    "usr": "c:objc(pl)RLMCollection"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RealmSwift10MutableSetC10collectionSo13RLMCollection_pvg",
+                "mangledName": "$s10RealmSwift10MutableSetC10collectionSo13RLMCollection_pvg",
+                "moduleName": "RealmSwift",
+                "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.RealmCollectionValue>",
+                "sugared_genericSig": "<Element where Element : RealmSwift.RealmCollectionValue>",
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init()",
@@ -26880,6 +27064,13 @@
           "Foundation.NSProxy"
         ],
         "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "RealmCollectionImpl",
+            "printedName": "RealmCollectionImpl",
+            "usr": "s:10RealmSwift0A14CollectionImplP",
+            "mangledName": "$s10RealmSwift0A14CollectionImplP"
+          },
           {
             "kind": "Conformance",
             "name": "Copyable",
@@ -54266,14 +54457,39 @@
             "usr": "s:10RealmSwift03AnyA10CollectionV10collectionSo13RLMCollection_pvp",
             "mangledName": "$s10RealmSwift03AnyA10CollectionV10collectionSo13RLMCollection_pvp",
             "moduleName": "RealmSwift",
-            "isInternal": true,
             "declAttributes": [
               "HasStorage",
               "AccessControl"
             ],
             "fixedbinaryorder": 0,
             "isLet": true,
-            "hasStorage": true
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RLMCollection",
+                    "printedName": "any Realm.RLMCollection",
+                    "usr": "c:objc(pl)RLMCollection"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RealmSwift03AnyA10CollectionV10collectionSo13RLMCollection_pvg",
+                "mangledName": "$s10RealmSwift03AnyA10CollectionV10collectionSo13RLMCollection_pvg",
+                "moduleName": "RealmSwift",
+                "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.RealmCollectionValue>",
+                "sugared_genericSig": "<Element where Element : RealmSwift.RealmCollectionValue>",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              }
+            ]
           },
           {
             "kind": "Var",
@@ -54307,6 +54523,42 @@
             ],
             "fixedbinaryorder": 1,
             "hasStorage": true
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(collection:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AnyRealmCollection",
+                "printedName": "RealmSwift.AnyRealmCollection<τ_0_0>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:10RealmSwift03AnyA10CollectionV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "RLMCollection",
+                "printedName": "any Realm.RLMCollection",
+                "usr": "c:objc(pl)RLMCollection"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:10RealmSwift03AnyA10CollectionV10collectionACyxGSo13RLMCollection_p_tcfc",
+            "mangledName": "$s10RealmSwift03AnyA10CollectionV10collectionACyxGSo13RLMCollection_p_tcfc",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.RealmCollectionValue>",
+            "sugared_genericSig": "<Element where Element : RealmSwift.RealmCollectionValue>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
           },
           {
             "kind": "Constructor",
@@ -54549,6 +54801,13 @@
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RealmCollectionImpl",
+            "printedName": "RealmCollectionImpl",
+            "usr": "s:10RealmSwift0A14CollectionImplP",
+            "mangledName": "$s10RealmSwift0A14CollectionImplP"
           },
           {
             "kind": "Conformance",
@@ -56165,6 +56424,1563 @@
         "printedName": "Realm",
         "declKind": "Import",
         "moduleName": "RealmSwift"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "RealmCollectionImpl",
+        "printedName": "RealmCollectionImpl",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "collection",
+            "printedName": "collection",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "RLMCollection",
+                "printedName": "any Realm.RLMCollection",
+                "usr": "c:objc(pl)RLMCollection"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10RealmSwift0A14CollectionImplP10collectionSo13RLMCollection_pvp",
+            "mangledName": "$s10RealmSwift0A14CollectionImplP10collectionSo13RLMCollection_pvp",
+            "moduleName": "RealmSwift",
+            "protocolReq": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RLMCollection",
+                    "printedName": "any Realm.RLMCollection",
+                    "usr": "c:objc(pl)RLMCollection"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RealmSwift0A14CollectionImplP10collectionSo13RLMCollection_pvg",
+                "mangledName": "$s10RealmSwift0A14CollectionImplP10collectionSo13RLMCollection_pvg",
+                "moduleName": "RealmSwift",
+                "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.RealmCollectionImpl>",
+                "sugared_genericSig": "<Self where Self : RealmSwift.RealmCollectionImpl>",
+                "protocolReq": true,
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(collection:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_0_0"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "RLMCollection",
+                "printedName": "any Realm.RLMCollection",
+                "usr": "c:objc(pl)RLMCollection"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:10RealmSwift0A14CollectionImplP10collectionxSo13RLMCollection_p_tcfc",
+            "mangledName": "$s10RealmSwift0A14CollectionImplP10collectionxSo13RLMCollection_p_tcfc",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.RealmCollectionImpl>",
+            "sugared_genericSig": "<Self where Self : RealmSwift.RealmCollectionImpl>",
+            "protocolReq": true,
+            "reqNewWitnessTableEntry": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "_observe",
+            "printedName": "_observe(_:on:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "RLMNotificationToken",
+                "printedName": "Realm.RLMNotificationToken",
+                "usr": "c:objc(cs)RLMNotificationToken"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.String]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Dispatch.DispatchQueue?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DispatchQueue",
+                    "printedName": "Dispatch.DispatchQueue",
+                    "usr": "c:objc(cs)OS_dispatch_queue"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_1_0"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAE8_observe_2on_So20RLMNotificationTokenCSaySSGSg_So17OS_dispatch_queueCSgqd__t5InputQyd__Rsz7Combine10SubscriberRd__lF",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAE8_observe_2on_So20RLMNotificationTokenCSaySSGSg_So17OS_dispatch_queueCSgqd__t5InputQyd__Rsz7Combine10SubscriberRd__lF",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : RealmSwift.RealmCollectionImpl, τ_0_0 == τ_1_0.Input, τ_1_0 : Combine.Subscriber>",
+            "sugared_genericSig": "<Self, S where Self : RealmSwift.RealmCollectionImpl, Self == S.Input, S : Combine.Subscriber>",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "_observe",
+            "printedName": "_observe(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "RLMNotificationToken",
+                "printedName": "Realm.RLMNotificationToken",
+                "usr": "c:objc(cs)RLMNotificationToken"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.String]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_1_0"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAE8_observeySo20RLMNotificationTokenCSaySSGSg_qd__t7Combine10SubscriberRd__yt5InputRtd__lF",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAE8_observeySo20RLMNotificationTokenCSaySSGSg_qd__t7Combine10SubscriberRd__yt5InputRtd__lF",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : RealmSwift.RealmCollectionImpl, τ_1_0 : Combine.Subscriber, τ_1_0.Input == ()>",
+            "sugared_genericSig": "<Self, S where Self : RealmSwift.RealmCollectionImpl, S : Combine.Subscriber, S.Input == ()>",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "_rlmObjcValue",
+            "printedName": "_rlmObjcValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ProtocolComposition",
+                "printedName": "Any"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAE13_rlmObjcValueypvp",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAE13_rlmObjcValueypvp",
+            "moduleName": "RealmSwift",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RealmSwift0A14CollectionImplPAAE13_rlmObjcValueypvg",
+                "mangledName": "$s10RealmSwift0A14CollectionImplPAAE13_rlmObjcValueypvg",
+                "moduleName": "RealmSwift",
+                "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.RealmCollectionImpl>",
+                "sugared_genericSig": "<Self where Self : RealmSwift.RealmCollectionImpl>",
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "_rlmFromObjc",
+            "printedName": "_rlmFromObjc(_:insideOptional:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "τ_0_0?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ProtocolComposition",
+                "printedName": "Any"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAE12_rlmFromObjc_14insideOptionalxSgyp_SbtFZ",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAE12_rlmFromObjc_14insideOptionalxSgyp_SbtFZ",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.RealmCollectionImpl>",
+            "sugared_genericSig": "<Self where Self : RealmSwift.RealmCollectionImpl>",
+            "static": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "realm",
+            "printedName": "realm",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "RealmSwift.Realm?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Realm",
+                    "printedName": "RealmSwift.Realm",
+                    "usr": "s:10RealmSwift0A0V"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAE5realmAA0A0VSgvp",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAE5realmAA0A0VSgvp",
+            "moduleName": "RealmSwift",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "RealmSwift.Realm?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Realm",
+                        "printedName": "RealmSwift.Realm",
+                        "usr": "s:10RealmSwift0A0V"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RealmSwift0A14CollectionImplPAAE5realmAA0A0VSgvg",
+                "mangledName": "$s10RealmSwift0A14CollectionImplPAAE5realmAA0A0VSgvg",
+                "moduleName": "RealmSwift",
+                "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.RealmCollectionImpl>",
+                "sugared_genericSig": "<Self where Self : RealmSwift.RealmCollectionImpl>",
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isInvalidated",
+            "printedName": "isInvalidated",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAE13isInvalidatedSbvp",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAE13isInvalidatedSbvp",
+            "moduleName": "RealmSwift",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RealmSwift0A14CollectionImplPAAE13isInvalidatedSbvg",
+                "mangledName": "$s10RealmSwift0A14CollectionImplPAAE13isInvalidatedSbvg",
+                "moduleName": "RealmSwift",
+                "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.RealmCollectionImpl>",
+                "sugared_genericSig": "<Self where Self : RealmSwift.RealmCollectionImpl>",
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "count",
+            "printedName": "count",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAE5countSivp",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAE5countSivp",
+            "moduleName": "RealmSwift",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RealmSwift0A14CollectionImplPAAE5countSivg",
+                "mangledName": "$s10RealmSwift0A14CollectionImplPAAE5countSivg",
+                "moduleName": "RealmSwift",
+                "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.RealmCollectionImpl>",
+                "sugared_genericSig": "<Self where Self : RealmSwift.RealmCollectionImpl>",
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Subscript",
+            "name": "subscript",
+            "printedName": "subscript(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "DependentMember",
+                "printedName": "τ_0_0.SubSequence"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Range",
+                "printedName": "Swift.Range<τ_0_0.Index>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DependentMember",
+                    "printedName": "τ_0_0.Index"
+                  }
+                ],
+                "usr": "s:Sn"
+              }
+            ],
+            "declKind": "Subscript",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAEys5SliceVyxGSnySiGcip",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAEys5SliceVyxGSnySiGcip",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.RealmCollectionImpl>",
+            "sugared_genericSig": "<Self where Self : RealmSwift.RealmCollectionImpl>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DependentMember",
+                    "printedName": "τ_0_0.SubSequence"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Range",
+                    "printedName": "Swift.Range<τ_0_0.Index>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "DependentMember",
+                        "printedName": "τ_0_0.Index"
+                      }
+                    ],
+                    "usr": "s:Sn"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RealmSwift0A14CollectionImplPAAEys5SliceVyxGSnySiGcig",
+                "mangledName": "$s10RealmSwift0A14CollectionImplPAAEys5SliceVyxGSnySiGcig",
+                "moduleName": "RealmSwift",
+                "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.RealmCollectionImpl>",
+                "sugared_genericSig": "<Self where Self : RealmSwift.RealmCollectionImpl>",
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "first",
+            "printedName": "first",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "τ_0_0.Element?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DependentMember",
+                    "printedName": "τ_0_0.Element"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAE5first7ElementQzSgvp",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAE5first7ElementQzSgvp",
+            "moduleName": "RealmSwift",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "τ_0_0.Element?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "DependentMember",
+                        "printedName": "τ_0_0.Element"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RealmSwift0A14CollectionImplPAAE5first7ElementQzSgvg",
+                "mangledName": "$s10RealmSwift0A14CollectionImplPAAE5first7ElementQzSgvg",
+                "moduleName": "RealmSwift",
+                "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.RealmCollectionImpl>",
+                "sugared_genericSig": "<Self where Self : RealmSwift.RealmCollectionImpl>",
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "last",
+            "printedName": "last",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "τ_0_0.Element?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DependentMember",
+                    "printedName": "τ_0_0.Element"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAE4last7ElementQzSgvp",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAE4last7ElementQzSgvp",
+            "moduleName": "RealmSwift",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "τ_0_0.Element?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "DependentMember",
+                        "printedName": "τ_0_0.Element"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RealmSwift0A14CollectionImplPAAE4last7ElementQzSgvg",
+                "mangledName": "$s10RealmSwift0A14CollectionImplPAAE4last7ElementQzSgvg",
+                "moduleName": "RealmSwift",
+                "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.RealmCollectionImpl>",
+                "sugared_genericSig": "<Self where Self : RealmSwift.RealmCollectionImpl>",
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "objects",
+            "printedName": "objects(at:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[τ_0_0.Element]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DependentMember",
+                    "printedName": "τ_0_0.Element"
+                  }
+                ],
+                "usr": "s:Sa"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "IndexSet",
+                "printedName": "Foundation.IndexSet",
+                "usr": "s:10Foundation8IndexSetV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAE7objects2atSay7ElementQzG10Foundation8IndexSetV_tF",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAE7objects2atSay7ElementQzG10Foundation8IndexSetV_tF",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.RealmCollectionImpl>",
+            "sugared_genericSig": "<Self where Self : RealmSwift.RealmCollectionImpl>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "index",
+            "printedName": "index(of:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Int?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "DependentMember",
+                "printedName": "τ_0_0.Element"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAE5index2ofSiSg7ElementQz_tF",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAE5index2ofSiSg7ElementQz_tF",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.RealmCollectionImpl>",
+            "sugared_genericSig": "<Self where Self : RealmSwift.RealmCollectionImpl>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "index",
+            "printedName": "index(matching:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Int?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "NSPredicate",
+                "printedName": "Foundation.NSPredicate",
+                "usr": "c:objc(cs)NSPredicate"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAE5index8matchingSiSgSo11NSPredicateC_tF",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAE5index8matchingSiSgSo11NSPredicateC_tF",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.RealmCollectionImpl>",
+            "sugared_genericSig": "<Self where Self : RealmSwift.RealmCollectionImpl>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "filter",
+            "printedName": "filter(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Results",
+                "printedName": "RealmSwift.Results<τ_0_0.Element>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DependentMember",
+                    "printedName": "τ_0_0.Element"
+                  }
+                ],
+                "usr": "s:10RealmSwift7ResultsV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "NSPredicate",
+                "printedName": "Foundation.NSPredicate",
+                "usr": "c:objc(cs)NSPredicate"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAE6filteryAA7ResultsVy7ElementQzGSo11NSPredicateCF",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAE6filteryAA7ResultsVy7ElementQzGSo11NSPredicateCF",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.RealmCollectionImpl>",
+            "sugared_genericSig": "<Self where Self : RealmSwift.RealmCollectionImpl>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "sorted",
+            "printedName": "sorted(by:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Results",
+                "printedName": "RealmSwift.Results<τ_0_0.Element>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DependentMember",
+                    "printedName": "τ_0_0.Element"
+                  }
+                ],
+                "usr": "s:10RealmSwift7ResultsV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_1_0"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAE6sorted2byAA7ResultsVy7ElementQzGqd___tSTRd__AA14SortDescriptorVAHRtd__lF",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAE6sorted2byAA7ResultsVy7ElementQzGqd___tSTRd__AA14SortDescriptorVAHRtd__lF",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : RealmSwift.RealmCollectionImpl, τ_1_0 : Swift.Sequence, τ_1_0.Element == RealmSwift.SortDescriptor>",
+            "sugared_genericSig": "<Self, S where Self : RealmSwift.RealmCollectionImpl, S : Swift.Sequence, S.Element == RealmSwift.SortDescriptor>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "distinct",
+            "printedName": "distinct(by:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Results",
+                "printedName": "RealmSwift.Results<τ_0_0.Element>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DependentMember",
+                    "printedName": "τ_0_0.Element"
+                  }
+                ],
+                "usr": "s:10RealmSwift7ResultsV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_1_0"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAE8distinct2byAA7ResultsVy7ElementQzGqd___tSTRd__SSAHRtd__lF",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAE8distinct2byAA7ResultsVy7ElementQzGqd___tSTRd__SSAHRtd__lF",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : RealmSwift.RealmCollectionImpl, τ_1_0 : Swift.Sequence, τ_1_0.Element == Swift.String>",
+            "sugared_genericSig": "<Self, S where Self : RealmSwift.RealmCollectionImpl, S : Swift.Sequence, S.Element == Swift.String>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "min",
+            "printedName": "min(ofProperty:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "τ_1_0?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_1_0"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAE3min10ofPropertyqd__SgSS_tAA17_HasPersistedTypeRd__AA06MinMaxJ00iJ0Rpd__lF",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAE3min10ofPropertyqd__SgSS_tAA17_HasPersistedTypeRd__AA06MinMaxJ00iJ0Rpd__lF",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : RealmSwift.RealmCollectionImpl, τ_1_0 : RealmSwift._HasPersistedType, τ_1_0.PersistedType : RealmSwift.MinMaxType>",
+            "sugared_genericSig": "<Self, T where Self : RealmSwift.RealmCollectionImpl, T : RealmSwift._HasPersistedType, T.PersistedType : RealmSwift.MinMaxType>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "max",
+            "printedName": "max(ofProperty:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "τ_1_0?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_1_0"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAE3max10ofPropertyqd__SgSS_tAA17_HasPersistedTypeRd__AA06MinMaxJ00iJ0Rpd__lF",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAE3max10ofPropertyqd__SgSS_tAA17_HasPersistedTypeRd__AA06MinMaxJ00iJ0Rpd__lF",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : RealmSwift.RealmCollectionImpl, τ_1_0 : RealmSwift._HasPersistedType, τ_1_0.PersistedType : RealmSwift.MinMaxType>",
+            "sugared_genericSig": "<Self, T where Self : RealmSwift.RealmCollectionImpl, T : RealmSwift._HasPersistedType, T.PersistedType : RealmSwift.MinMaxType>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "sum",
+            "printedName": "sum(ofProperty:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_1_0"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAE3sum10ofPropertyqd__SS_tAA17_HasPersistedTypeRd__AA07AddableJ00iJ0Rpd__lF",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAE3sum10ofPropertyqd__SS_tAA17_HasPersistedTypeRd__AA07AddableJ00iJ0Rpd__lF",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : RealmSwift.RealmCollectionImpl, τ_1_0 : RealmSwift._HasPersistedType, τ_1_0.PersistedType : RealmSwift.AddableType>",
+            "sugared_genericSig": "<Self, T where Self : RealmSwift.RealmCollectionImpl, T : RealmSwift._HasPersistedType, T.PersistedType : RealmSwift.AddableType>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "average",
+            "printedName": "average(ofProperty:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "τ_1_0?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_1_0"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAE7average10ofPropertyqd__SgSS_tAA17_HasPersistedTypeRd__AA07AddableJ00iJ0Rpd__lF",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAE7average10ofPropertyqd__SgSS_tAA17_HasPersistedTypeRd__AA07AddableJ00iJ0Rpd__lF",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : RealmSwift.RealmCollectionImpl, τ_1_0 : RealmSwift._HasPersistedType, τ_1_0.PersistedType : RealmSwift.AddableType>",
+            "sugared_genericSig": "<Self, T where Self : RealmSwift.RealmCollectionImpl, T : RealmSwift._HasPersistedType, T.PersistedType : RealmSwift.AddableType>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "value",
+            "printedName": "value(forKey:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Any?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAE5value6forKeyypSgSS_tF",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAE5value6forKeyypSgSS_tF",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.RealmCollectionImpl>",
+            "sugared_genericSig": "<Self where Self : RealmSwift.RealmCollectionImpl>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "value",
+            "printedName": "value(forKeyPath:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Any?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAE5value10forKeyPathypSgSS_tF",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAE5value10forKeyPathypSgSS_tF",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.RealmCollectionImpl>",
+            "sugared_genericSig": "<Self where Self : RealmSwift.RealmCollectionImpl>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setValue",
+            "printedName": "setValue(_:forKey:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Any?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAE8setValue_6forKeyyypSg_SStF",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAE8setValue_6forKeyyypSg_SStF",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.RealmCollectionImpl>",
+            "sugared_genericSig": "<Self where Self : RealmSwift.RealmCollectionImpl>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "observe",
+            "printedName": "observe(keyPaths:on:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "RLMNotificationToken",
+                "printedName": "Realm.RLMNotificationToken",
+                "usr": "c:objc(cs)RLMNotificationToken"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.String]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Dispatch.DispatchQueue?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DispatchQueue",
+                    "printedName": "Dispatch.DispatchQueue",
+                    "usr": "c:objc(cs)OS_dispatch_queue"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(RealmSwift.RealmCollectionChange<τ_0_0>) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RealmCollectionChange",
+                    "printedName": "RealmSwift.RealmCollectionChange<τ_0_0>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "GenericTypeParam",
+                        "printedName": "τ_0_0"
+                      }
+                    ],
+                    "usr": "s:10RealmSwift0A16CollectionChangeO"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAE7observe8keyPaths2on_So20RLMNotificationTokenCSaySSGSg_So17OS_dispatch_queueCSgyAA0aC6ChangeOyxGctF",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAE7observe8keyPaths2on_So20RLMNotificationTokenCSaySSGSg_So17OS_dispatch_queueCSgyAA0aC6ChangeOyxGctF",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.RealmCollectionImpl>",
+            "sugared_genericSig": "<Self where Self : RealmSwift.RealmCollectionImpl>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "observe",
+            "printedName": "observe(keyPaths:on:_isolation:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "RLMNotificationToken",
+                "printedName": "Realm.RLMNotificationToken",
+                "usr": "c:objc(cs)RLMNotificationToken"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.String]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_1_0"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(any _Concurrency.Actor)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Actor",
+                    "printedName": "any _Concurrency.Actor",
+                    "usr": "s:ScA"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(isolated τ_1_0, RealmSwift.RealmCollectionChange<τ_0_0>) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Tuple",
+                    "printedName": "(τ_1_0, RealmSwift.RealmCollectionChange<τ_0_0>)",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "GenericTypeParam",
+                        "printedName": "τ_1_0"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "RealmCollectionChange",
+                        "printedName": "RealmSwift.RealmCollectionChange<τ_0_0>",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "GenericTypeParam",
+                            "printedName": "τ_0_0"
+                          }
+                        ],
+                        "usr": "s:10RealmSwift0A16CollectionChangeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAE7observe8keyPaths2on10_isolation_So20RLMNotificationTokenCSaySSGSg_qd__ScA_pSgYiyqd__Yi_AA0aC6ChangeOyxGtYbctYaScARd__lF",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAE7observe8keyPaths2on10_isolation_So20RLMNotificationTokenCSaySSGSg_qd__ScA_pSgYiyqd__Yi_AA0aC6ChangeOyxGtYbctYaScARd__lF",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : RealmSwift.RealmCollectionImpl, τ_1_0 : _Concurrency.Actor>",
+            "sugared_genericSig": "<Self, A where Self : RealmSwift.RealmCollectionImpl, A : _Concurrency.Actor>",
+            "intro_Macosx": "10.15",
+            "intro_iOS": "13.0",
+            "intro_tvOS": "13.0",
+            "intro_watchOS": "6.0",
+            "declAttributes": [
+              "AccessControl",
+              "Available",
+              "Available",
+              "Available",
+              "Available"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "isFrozen",
+            "printedName": "isFrozen",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAE8isFrozenSbvp",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAE8isFrozenSbvp",
+            "moduleName": "RealmSwift",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RealmSwift0A14CollectionImplPAAE8isFrozenSbvg",
+                "mangledName": "$s10RealmSwift0A14CollectionImplPAAE8isFrozenSbvg",
+                "moduleName": "RealmSwift",
+                "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.RealmCollectionImpl>",
+                "sugared_genericSig": "<Self where Self : RealmSwift.RealmCollectionImpl>",
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "freeze",
+            "printedName": "freeze()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_0_0"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAE6freezexyF",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAE6freezexyF",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.RealmCollectionImpl>",
+            "sugared_genericSig": "<Self where Self : RealmSwift.RealmCollectionImpl>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "thaw",
+            "printedName": "thaw()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "τ_0_0?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAE4thawxSgyF",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAE4thawxSgyF",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.RealmCollectionImpl>",
+            "sugared_genericSig": "<Self where Self : RealmSwift.RealmCollectionImpl>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "sectioned",
+            "printedName": "sectioned(sortDescriptors:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SectionedResults",
+                "printedName": "RealmSwift.SectionedResults<τ_1_0, τ_0_0.Element>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_1_0"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DependentMember",
+                    "printedName": "τ_0_0.Element"
+                  }
+                ],
+                "usr": "s:10RealmSwift16SectionedResultsV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[RealmSwift.SortDescriptor]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SortDescriptor",
+                    "printedName": "RealmSwift.SortDescriptor",
+                    "usr": "s:10RealmSwift14SortDescriptorV"
+                  }
+                ],
+                "usr": "s:Sa"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(τ_0_0.Element) -> τ_1_0",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_1_0"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DependentMember",
+                    "printedName": "τ_0_0.Element"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10RealmSwift0A14CollectionImplPAAE9sectioned15sortDescriptors_AA16SectionedResultsVyqd__7ElementQzGSayAA14SortDescriptorVG_qd__AIctAA12_PersistableRd__SHRd__lF",
+            "mangledName": "$s10RealmSwift0A14CollectionImplPAAE9sectioned15sortDescriptors_AA16SectionedResultsVyqd__7ElementQzGSayAA14SortDescriptorVG_qd__AIctAA12_PersistableRd__SHRd__lF",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : RealmSwift.RealmCollectionImpl, τ_1_0 : RealmSwift._Persistable, τ_1_0 : Swift.Hashable>",
+            "sugared_genericSig": "<Self, Key where Self : RealmSwift.RealmCollectionImpl, Key : RealmSwift._Persistable, Key : Swift.Hashable>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:10RealmSwift0A14CollectionImplP",
+        "mangledName": "$s10RealmSwift0A14CollectionImplP",
+        "moduleName": "RealmSwift",
+        "genericSig": "<τ_0_0 : RealmSwift.RealmCollection, τ_0_0.Index == Swift.Int, τ_0_0.SubSequence == Swift.Slice<τ_0_0>>",
+        "sugared_genericSig": "<Self : RealmSwift.RealmCollection, Self.Index == Swift.Int, Self.SubSequence == Swift.Slice<Self>>",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RealmCollection",
+            "printedName": "RealmCollection",
+            "usr": "s:10RealmSwift0A10CollectionP",
+            "mangledName": "$s10RealmSwift0A10CollectionP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RealmCollectionBase",
+            "printedName": "RealmCollectionBase",
+            "usr": "s:10RealmSwift0A14CollectionBaseP",
+            "mangledName": "$s10RealmSwift0A14CollectionBaseP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ThreadConfined",
+            "printedName": "ThreadConfined",
+            "usr": "s:10RealmSwift14ThreadConfinedP",
+            "mangledName": "$s10RealmSwift14ThreadConfinedP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "LazyCollectionProtocol",
+            "printedName": "LazyCollectionProtocol",
+            "usr": "s:s22LazyCollectionProtocolP",
+            "mangledName": "$ss22LazyCollectionProtocolP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "LazySequenceProtocol",
+            "printedName": "LazySequenceProtocol",
+            "usr": "s:s20LazySequenceProtocolP",
+            "mangledName": "$ss20LazySequenceProtocolP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sequence",
+            "printedName": "Sequence",
+            "usr": "s:ST",
+            "mangledName": "$sST"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Collection",
+            "printedName": "Collection",
+            "usr": "s:Sl",
+            "mangledName": "$sSl"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RandomAccessCollection",
+            "printedName": "RandomAccessCollection",
+            "usr": "s:Sk",
+            "mangledName": "$sSk"
+          },
+          {
+            "kind": "Conformance",
+            "name": "BidirectionalCollection",
+            "printedName": "BidirectionalCollection",
+            "usr": "s:SK",
+            "mangledName": "$sSK"
+          }
+        ]
       },
       {
         "kind": "TypeDecl",
@@ -59305,14 +61121,39 @@
             "usr": "s:10RealmSwift7ResultsV10collectionSo13RLMCollection_pvp",
             "mangledName": "$s10RealmSwift7ResultsV10collectionSo13RLMCollection_pvp",
             "moduleName": "RealmSwift",
-            "isInternal": true,
             "declAttributes": [
               "HasStorage",
               "AccessControl"
             ],
             "fixedbinaryorder": 0,
             "isLet": true,
-            "hasStorage": true
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RLMCollection",
+                    "printedName": "any Realm.RLMCollection",
+                    "usr": "c:objc(pl)RLMCollection"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RealmSwift7ResultsV10collectionSo13RLMCollection_pvg",
+                "mangledName": "$s10RealmSwift7ResultsV10collectionSo13RLMCollection_pvg",
+                "moduleName": "RealmSwift",
+                "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.RealmCollectionValue>",
+                "sugared_genericSig": "<Element where Element : RealmSwift.RealmCollectionValue>",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              }
+            ]
           },
           {
             "kind": "Var",
@@ -59356,6 +61197,43 @@
                 "accessorKind": "get"
               }
             ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(collection:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Results",
+                "printedName": "RealmSwift.Results<τ_0_0>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:10RealmSwift7ResultsV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "RLMCollection",
+                "printedName": "any Realm.RLMCollection",
+                "usr": "c:objc(pl)RLMCollection"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:10RealmSwift7ResultsV10collectionACyxGSo13RLMCollection_p_tcfc",
+            "mangledName": "$s10RealmSwift7ResultsV10collectionACyxGSo13RLMCollection_p_tcfc",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.RealmCollectionValue>",
+            "sugared_genericSig": "<Element where Element : RealmSwift.RealmCollectionValue>",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
           },
           {
             "kind": "Subscript",
@@ -59709,6 +61587,13 @@
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RealmCollectionImpl",
+            "printedName": "RealmCollectionImpl",
+            "usr": "s:10RealmSwift0A14CollectionImplP",
+            "mangledName": "$s10RealmSwift0A14CollectionImplP"
           },
           {
             "kind": "Conformance",
@@ -62052,9 +63937,778 @@
       },
       {
         "kind": "TypeDecl",
+        "name": "SectionedResultImpl",
+        "printedName": "SectionedResultImpl",
+        "children": [
+          {
+            "kind": "AssociatedType",
+            "name": "Collection",
+            "printedName": "Collection",
+            "declKind": "AssociatedType",
+            "usr": "s:10RealmSwift19SectionedResultImplP10CollectionQa",
+            "mangledName": "$s10RealmSwift19SectionedResultImplP10CollectionQa",
+            "moduleName": "RealmSwift",
+            "protocolReq": true
+          },
+          {
+            "kind": "Var",
+            "name": "collection",
+            "printedName": "collection",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "DependentMember",
+                "printedName": "τ_0_0.Collection"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10RealmSwift19SectionedResultImplP10collection10CollectionQzvp",
+            "mangledName": "$s10RealmSwift19SectionedResultImplP10collection10CollectionQzvp",
+            "moduleName": "RealmSwift",
+            "protocolReq": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DependentMember",
+                    "printedName": "τ_0_0.Collection"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RealmSwift19SectionedResultImplP10collection10CollectionQzvg",
+                "mangledName": "$s10RealmSwift19SectionedResultImplP10collection10CollectionQzvg",
+                "moduleName": "RealmSwift",
+                "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.SectionedResultImpl>",
+                "sugared_genericSig": "<Self where Self : RealmSwift.SectionedResultImpl>",
+                "protocolReq": true,
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DependentMember",
+                    "printedName": "τ_0_0.Collection"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RealmSwift19SectionedResultImplP10collection10CollectionQzvs",
+                "mangledName": "$s10RealmSwift19SectionedResultImplP10collection10CollectionQzvs",
+                "moduleName": "RealmSwift",
+                "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.SectionedResultImpl>",
+                "sugared_genericSig": "<Self where Self : RealmSwift.SectionedResultImpl>",
+                "protocolReq": true,
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RealmSwift19SectionedResultImplP10collection10CollectionQzvM",
+                "mangledName": "$s10RealmSwift19SectionedResultImplP10collection10CollectionQzvM",
+                "moduleName": "RealmSwift",
+                "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.SectionedResultImpl>",
+                "sugared_genericSig": "<Self where Self : RealmSwift.SectionedResultImpl>",
+                "protocolReq": true,
+                "implicit": true,
+                "reqNewWitnessTableEntry": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rlmSectionedResult:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_0_0"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "DependentMember",
+                "printedName": "τ_0_0.Collection"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:10RealmSwift19SectionedResultImplP03rlmcD0x10CollectionQz_tcfc",
+            "mangledName": "$s10RealmSwift19SectionedResultImplP03rlmcD0x10CollectionQz_tcfc",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.SectionedResultImpl>",
+            "sugared_genericSig": "<Self where Self : RealmSwift.SectionedResultImpl>",
+            "protocolReq": true,
+            "reqNewWitnessTableEntry": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "startIndex",
+            "printedName": "startIndex",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10RealmSwift19SectionedResultImplPAAE10startIndexSivp",
+            "mangledName": "$s10RealmSwift19SectionedResultImplPAAE10startIndexSivp",
+            "moduleName": "RealmSwift",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RealmSwift19SectionedResultImplPAAE10startIndexSivg",
+                "mangledName": "$s10RealmSwift19SectionedResultImplPAAE10startIndexSivg",
+                "moduleName": "RealmSwift",
+                "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.SectionedResultImpl>",
+                "sugared_genericSig": "<Self where Self : RealmSwift.SectionedResultImpl>",
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "endIndex",
+            "printedName": "endIndex",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10RealmSwift19SectionedResultImplPAAE8endIndexSivp",
+            "mangledName": "$s10RealmSwift19SectionedResultImplPAAE8endIndexSivp",
+            "moduleName": "RealmSwift",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RealmSwift19SectionedResultImplPAAE8endIndexSivg",
+                "mangledName": "$s10RealmSwift19SectionedResultImplPAAE8endIndexSivg",
+                "moduleName": "RealmSwift",
+                "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.SectionedResultImpl>",
+                "sugared_genericSig": "<Self where Self : RealmSwift.SectionedResultImpl>",
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "realm",
+            "printedName": "realm",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "RealmSwift.Realm?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Realm",
+                    "printedName": "RealmSwift.Realm",
+                    "usr": "s:10RealmSwift0A0V"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10RealmSwift19SectionedResultImplPAAE5realmAA0A0VSgvp",
+            "mangledName": "$s10RealmSwift19SectionedResultImplPAAE5realmAA0A0VSgvp",
+            "moduleName": "RealmSwift",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "RealmSwift.Realm?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Realm",
+                        "printedName": "RealmSwift.Realm",
+                        "usr": "s:10RealmSwift0A0V"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RealmSwift19SectionedResultImplPAAE5realmAA0A0VSgvg",
+                "mangledName": "$s10RealmSwift19SectionedResultImplPAAE5realmAA0A0VSgvg",
+                "moduleName": "RealmSwift",
+                "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.SectionedResultImpl>",
+                "sugared_genericSig": "<Self where Self : RealmSwift.SectionedResultImpl>",
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isInvalidated",
+            "printedName": "isInvalidated",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10RealmSwift19SectionedResultImplPAAE13isInvalidatedSbvp",
+            "mangledName": "$s10RealmSwift19SectionedResultImplPAAE13isInvalidatedSbvp",
+            "moduleName": "RealmSwift",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RealmSwift19SectionedResultImplPAAE13isInvalidatedSbvg",
+                "mangledName": "$s10RealmSwift19SectionedResultImplPAAE13isInvalidatedSbvg",
+                "moduleName": "RealmSwift",
+                "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.SectionedResultImpl>",
+                "sugared_genericSig": "<Self where Self : RealmSwift.SectionedResultImpl>",
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isFrozen",
+            "printedName": "isFrozen",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10RealmSwift19SectionedResultImplPAAE8isFrozenSbvp",
+            "mangledName": "$s10RealmSwift19SectionedResultImplPAAE8isFrozenSbvp",
+            "moduleName": "RealmSwift",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RealmSwift19SectionedResultImplPAAE8isFrozenSbvg",
+                "mangledName": "$s10RealmSwift19SectionedResultImplPAAE8isFrozenSbvg",
+                "moduleName": "RealmSwift",
+                "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.SectionedResultImpl>",
+                "sugared_genericSig": "<Self where Self : RealmSwift.SectionedResultImpl>",
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "freeze",
+            "printedName": "freeze()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "GenericTypeParam",
+                "printedName": "τ_0_0"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10RealmSwift19SectionedResultImplPAAE6freezexyF",
+            "mangledName": "$s10RealmSwift19SectionedResultImplPAAE6freezexyF",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.SectionedResultImpl>",
+            "sugared_genericSig": "<Self where Self : RealmSwift.SectionedResultImpl>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "thaw",
+            "printedName": "thaw()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "τ_0_0?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10RealmSwift19SectionedResultImplPAAE4thawxSgyF",
+            "mangledName": "$s10RealmSwift19SectionedResultImplPAAE4thawxSgyF",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.SectionedResultImpl>",
+            "sugared_genericSig": "<Self where Self : RealmSwift.SectionedResultImpl>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "observe",
+            "printedName": "observe(keyPaths:on:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "RLMNotificationToken",
+                "printedName": "Realm.RLMNotificationToken",
+                "usr": "c:objc(cs)RLMNotificationToken"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.String]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Dispatch.DispatchQueue?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DispatchQueue",
+                    "printedName": "Dispatch.DispatchQueue",
+                    "usr": "c:objc(cs)OS_dispatch_queue"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(RealmSwift.SectionedResultsChange<τ_0_0>) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SectionedResultsChange",
+                    "printedName": "RealmSwift.SectionedResultsChange<τ_0_0>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "GenericTypeParam",
+                        "printedName": "τ_0_0"
+                      }
+                    ],
+                    "usr": "s:10RealmSwift22SectionedResultsChangeO"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10RealmSwift19SectionedResultImplPAAE7observe8keyPaths2on_So20RLMNotificationTokenCSaySSGSg_So17OS_dispatch_queueCSgyAA0C13ResultsChangeOyxGctF",
+            "mangledName": "$s10RealmSwift19SectionedResultImplPAAE7observe8keyPaths2on_So20RLMNotificationTokenCSaySSGSg_So17OS_dispatch_queueCSgyAA0C13ResultsChangeOyxGctF",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0 where τ_0_0 : RealmSwift.SectionedResultImpl>",
+            "sugared_genericSig": "<Self where Self : RealmSwift.SectionedResultImpl>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:10RealmSwift19SectionedResultImplP",
+        "mangledName": "$s10RealmSwift19SectionedResultImplP",
+        "moduleName": "RealmSwift",
+        "genericSig": "<τ_0_0 : RealmSwift.RealmSectionedResult, τ_0_0.Collection : Realm.RLMSectionedResult>",
+        "sugared_genericSig": "<Self : RealmSwift.RealmSectionedResult, Self.Collection : Realm.RLMSectionedResult>",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RealmSectionedResult",
+            "printedName": "RealmSectionedResult",
+            "usr": "s:10RealmSwift0A15SectionedResultP",
+            "mangledName": "$s10RealmSwift0A15SectionedResultP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ThreadConfined",
+            "printedName": "ThreadConfined",
+            "usr": "s:10RealmSwift14ThreadConfinedP",
+            "mangledName": "$s10RealmSwift14ThreadConfinedP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RandomAccessCollection",
+            "printedName": "RandomAccessCollection",
+            "usr": "s:Sk",
+            "mangledName": "$sSk"
+          },
+          {
+            "kind": "Conformance",
+            "name": "BidirectionalCollection",
+            "printedName": "BidirectionalCollection",
+            "usr": "s:SK",
+            "mangledName": "$sSK"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Collection",
+            "printedName": "Collection",
+            "usr": "s:Sl",
+            "mangledName": "$sSl"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sequence",
+            "printedName": "Sequence",
+            "usr": "s:ST",
+            "mangledName": "$sST"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
         "name": "SectionedResults",
         "printedName": "SectionedResults",
         "children": [
+          {
+            "kind": "Var",
+            "name": "collection",
+            "printedName": "collection",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "RLMSectionedResults",
+                "printedName": "Realm.RLMSectionedResults<any Realm.RLMValue, any Realm.RLMValue>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RLMValue",
+                    "printedName": "any Realm.RLMValue",
+                    "usr": "c:objc(pl)RLMValue"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RLMValue",
+                    "printedName": "any Realm.RLMValue",
+                    "usr": "c:objc(pl)RLMValue"
+                  }
+                ],
+                "usr": "c:objc(cs)RLMSectionedResults"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10RealmSwift16SectionedResultsV10collectionSo012RLMSectionedD0CySo8RLMValue_pSoAG_pGvp",
+            "mangledName": "$s10RealmSwift16SectionedResultsV10collectionSo012RLMSectionedD0CySo8RLMValue_pSoAG_pGvp",
+            "moduleName": "RealmSwift",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RLMSectionedResults",
+                    "printedName": "Realm.RLMSectionedResults<any Realm.RLMValue, any Realm.RLMValue>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "RLMValue",
+                        "printedName": "any Realm.RLMValue",
+                        "usr": "c:objc(pl)RLMValue"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "RLMValue",
+                        "printedName": "any Realm.RLMValue",
+                        "usr": "c:objc(pl)RLMValue"
+                      }
+                    ],
+                    "usr": "c:objc(cs)RLMSectionedResults"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RealmSwift16SectionedResultsV10collectionSo012RLMSectionedD0CySo8RLMValue_pSoAG_pGvg",
+                "mangledName": "$s10RealmSwift16SectionedResultsV10collectionSo012RLMSectionedD0CySo8RLMValue_pSoAG_pGvg",
+                "moduleName": "RealmSwift",
+                "genericSig": "<τ_0_0, τ_0_1 where τ_0_0 : RealmSwift._Persistable, τ_0_0 : Swift.Hashable, τ_0_1 : RealmSwift.RealmCollectionValue>",
+                "sugared_genericSig": "<Key, SectionElement where Key : RealmSwift._Persistable, Key : Swift.Hashable, SectionElement : RealmSwift.RealmCollectionValue>",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RLMSectionedResults",
+                    "printedName": "Realm.RLMSectionedResults<any Realm.RLMValue, any Realm.RLMValue>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "RLMValue",
+                        "printedName": "any Realm.RLMValue",
+                        "usr": "c:objc(pl)RLMValue"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "RLMValue",
+                        "printedName": "any Realm.RLMValue",
+                        "usr": "c:objc(pl)RLMValue"
+                      }
+                    ],
+                    "usr": "c:objc(cs)RLMSectionedResults"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RealmSwift16SectionedResultsV10collectionSo012RLMSectionedD0CySo8RLMValue_pSoAG_pGvs",
+                "mangledName": "$s10RealmSwift16SectionedResultsV10collectionSo012RLMSectionedD0CySo8RLMValue_pSoAG_pGvs",
+                "moduleName": "RealmSwift",
+                "genericSig": "<τ_0_0, τ_0_1 where τ_0_0 : RealmSwift._Persistable, τ_0_0 : Swift.Hashable, τ_0_1 : RealmSwift.RealmCollectionValue>",
+                "sugared_genericSig": "<Key, SectionElement where Key : RealmSwift._Persistable, Key : Swift.Hashable, SectionElement : RealmSwift.RealmCollectionValue>",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RealmSwift16SectionedResultsV10collectionSo012RLMSectionedD0CySo8RLMValue_pSoAG_pGvM",
+                "mangledName": "$s10RealmSwift16SectionedResultsV10collectionSo012RLMSectionedD0CySo8RLMValue_pSoAG_pGvM",
+                "moduleName": "RealmSwift",
+                "genericSig": "<τ_0_0, τ_0_1 where τ_0_0 : RealmSwift._Persistable, τ_0_0 : Swift.Hashable, τ_0_1 : RealmSwift.RealmCollectionValue>",
+                "sugared_genericSig": "<Key, SectionElement where Key : RealmSwift._Persistable, Key : Swift.Hashable, SectionElement : RealmSwift.RealmCollectionValue>",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rlmSectionedResult:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SectionedResults",
+                "printedName": "RealmSwift.SectionedResults<τ_0_0, τ_0_1>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_1"
+                  }
+                ],
+                "usr": "s:10RealmSwift16SectionedResultsV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "RLMSectionedResults",
+                "printedName": "Realm.RLMSectionedResults<any Realm.RLMValue, any Realm.RLMValue>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RLMValue",
+                    "printedName": "any Realm.RLMValue",
+                    "usr": "c:objc(pl)RLMValue"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RLMValue",
+                    "printedName": "any Realm.RLMValue",
+                    "usr": "c:objc(pl)RLMValue"
+                  }
+                ],
+                "usr": "c:objc(cs)RLMSectionedResults"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:10RealmSwift16SectionedResultsV03rlmC6ResultACyxq_GSo012RLMSectionedD0CySo8RLMValue_pSoAH_pG_tcfc",
+            "mangledName": "$s10RealmSwift16SectionedResultsV03rlmC6ResultACyxq_GSo012RLMSectionedD0CySo8RLMValue_pSoAH_pG_tcfc",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0, τ_0_1 where τ_0_0 : RealmSwift._Persistable, τ_0_0 : Swift.Hashable, τ_0_1 : RealmSwift.RealmCollectionValue>",
+            "sugared_genericSig": "<Key, SectionElement where Key : RealmSwift._Persistable, Key : Swift.Hashable, SectionElement : RealmSwift.RealmCollectionValue>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
           {
             "kind": "Var",
             "name": "allKeys",
@@ -62981,6 +65635,42 @@
           },
           {
             "kind": "Conformance",
+            "name": "SectionedResultImpl",
+            "printedName": "SectionedResultImpl",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Collection",
+                "printedName": "Collection",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RLMSectionedResults",
+                    "printedName": "Realm.RLMSectionedResults<any Realm.RLMValue, any Realm.RLMValue>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "RLMValue",
+                        "printedName": "any Realm.RLMValue",
+                        "usr": "c:objc(pl)RLMValue"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "RLMValue",
+                        "printedName": "any Realm.RLMValue",
+                        "usr": "c:objc(pl)RLMValue"
+                      }
+                    ],
+                    "usr": "c:objc(cs)RLMSectionedResults"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:10RealmSwift19SectionedResultImplP",
+            "mangledName": "$s10RealmSwift19SectionedResultImplP"
+          },
+          {
+            "kind": "Conformance",
             "name": "RealmSectionedResult",
             "printedName": "RealmSectionedResult",
             "usr": "s:10RealmSwift0A15SectionedResultP",
@@ -63408,6 +66098,194 @@
         "name": "ResultsSection",
         "printedName": "ResultsSection",
         "children": [
+          {
+            "kind": "Var",
+            "name": "collection",
+            "printedName": "collection",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "RLMSection",
+                "printedName": "Realm.RLMSection<any Realm.RLMValue, any Realm.RLMValue>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RLMValue",
+                    "printedName": "any Realm.RLMValue",
+                    "usr": "c:objc(pl)RLMValue"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RLMValue",
+                    "printedName": "any Realm.RLMValue",
+                    "usr": "c:objc(pl)RLMValue"
+                  }
+                ],
+                "usr": "c:objc(cs)RLMSection"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10RealmSwift14ResultsSectionV10collectionSo10RLMSectionCySo8RLMValue_pSoAG_pGvp",
+            "mangledName": "$s10RealmSwift14ResultsSectionV10collectionSo10RLMSectionCySo8RLMValue_pSoAG_pGvp",
+            "moduleName": "RealmSwift",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RLMSection",
+                    "printedName": "Realm.RLMSection<any Realm.RLMValue, any Realm.RLMValue>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "RLMValue",
+                        "printedName": "any Realm.RLMValue",
+                        "usr": "c:objc(pl)RLMValue"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "RLMValue",
+                        "printedName": "any Realm.RLMValue",
+                        "usr": "c:objc(pl)RLMValue"
+                      }
+                    ],
+                    "usr": "c:objc(cs)RLMSection"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RealmSwift14ResultsSectionV10collectionSo10RLMSectionCySo8RLMValue_pSoAG_pGvg",
+                "mangledName": "$s10RealmSwift14ResultsSectionV10collectionSo10RLMSectionCySo8RLMValue_pSoAG_pGvg",
+                "moduleName": "RealmSwift",
+                "genericSig": "<τ_0_0, τ_0_1 where τ_0_0 : RealmSwift._Persistable, τ_0_0 : Swift.Hashable, τ_0_1 : RealmSwift.RealmCollectionValue>",
+                "sugared_genericSig": "<Key, T where Key : RealmSwift._Persistable, Key : Swift.Hashable, T : RealmSwift.RealmCollectionValue>",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RLMSection",
+                    "printedName": "Realm.RLMSection<any Realm.RLMValue, any Realm.RLMValue>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "RLMValue",
+                        "printedName": "any Realm.RLMValue",
+                        "usr": "c:objc(pl)RLMValue"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "RLMValue",
+                        "printedName": "any Realm.RLMValue",
+                        "usr": "c:objc(pl)RLMValue"
+                      }
+                    ],
+                    "usr": "c:objc(cs)RLMSection"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RealmSwift14ResultsSectionV10collectionSo10RLMSectionCySo8RLMValue_pSoAG_pGvs",
+                "mangledName": "$s10RealmSwift14ResultsSectionV10collectionSo10RLMSectionCySo8RLMValue_pSoAG_pGvs",
+                "moduleName": "RealmSwift",
+                "genericSig": "<τ_0_0, τ_0_1 where τ_0_0 : RealmSwift._Persistable, τ_0_0 : Swift.Hashable, τ_0_1 : RealmSwift.RealmCollectionValue>",
+                "sugared_genericSig": "<Key, T where Key : RealmSwift._Persistable, Key : Swift.Hashable, T : RealmSwift.RealmCollectionValue>",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10RealmSwift14ResultsSectionV10collectionSo10RLMSectionCySo8RLMValue_pSoAG_pGvM",
+                "mangledName": "$s10RealmSwift14ResultsSectionV10collectionSo10RLMSectionCySo8RLMValue_pSoAG_pGvM",
+                "moduleName": "RealmSwift",
+                "genericSig": "<τ_0_0, τ_0_1 where τ_0_0 : RealmSwift._Persistable, τ_0_0 : Swift.Hashable, τ_0_1 : RealmSwift.RealmCollectionValue>",
+                "sugared_genericSig": "<Key, T where Key : RealmSwift._Persistable, Key : Swift.Hashable, T : RealmSwift.RealmCollectionValue>",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rlmSectionedResult:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ResultsSection",
+                "printedName": "RealmSwift.ResultsSection<τ_0_0, τ_0_1>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_0"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "GenericTypeParam",
+                    "printedName": "τ_0_1"
+                  }
+                ],
+                "usr": "s:10RealmSwift14ResultsSectionV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "RLMSection",
+                "printedName": "Realm.RLMSection<any Realm.RLMValue, any Realm.RLMValue>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RLMValue",
+                    "printedName": "any Realm.RLMValue",
+                    "usr": "c:objc(pl)RLMValue"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RLMValue",
+                    "printedName": "any Realm.RLMValue",
+                    "usr": "c:objc(pl)RLMValue"
+                  }
+                ],
+                "usr": "c:objc(cs)RLMSection"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:10RealmSwift14ResultsSectionV18rlmSectionedResultACyxq_GSo10RLMSectionCySo8RLMValue_pSoAH_pG_tcfc",
+            "mangledName": "$s10RealmSwift14ResultsSectionV18rlmSectionedResultACyxq_GSo10RLMSectionCySo8RLMValue_pSoAH_pG_tcfc",
+            "moduleName": "RealmSwift",
+            "genericSig": "<τ_0_0, τ_0_1 where τ_0_0 : RealmSwift._Persistable, τ_0_0 : Swift.Hashable, τ_0_1 : RealmSwift.RealmCollectionValue>",
+            "sugared_genericSig": "<Key, T where Key : RealmSwift._Persistable, Key : Swift.Hashable, T : RealmSwift.RealmCollectionValue>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
           {
             "kind": "Var",
             "name": "key",
@@ -64270,6 +67148,42 @@
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SectionedResultImpl",
+            "printedName": "SectionedResultImpl",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Collection",
+                "printedName": "Collection",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RLMSection",
+                    "printedName": "Realm.RLMSection<any Realm.RLMValue, any Realm.RLMValue>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "RLMValue",
+                        "printedName": "any Realm.RLMValue",
+                        "usr": "c:objc(pl)RLMValue"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "RLMValue",
+                        "printedName": "any Realm.RLMValue",
+                        "usr": "c:objc(pl)RLMValue"
+                      }
+                    ],
+                    "usr": "c:objc(cs)RLMSection"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:10RealmSwift19SectionedResultImplP",
+            "mangledName": "$s10RealmSwift19SectionedResultImplP"
           },
           {
             "kind": "Conformance",
@@ -112448,819 +115362,819 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Impl\/BasicTypes.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Impl\/BasicTypes.swift",
       "kind": "BooleanLiteral",
       "offset": 4674,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Impl\/BasicTypes.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Impl\/BasicTypes.swift",
       "kind": "BooleanLiteral",
       "offset": 5374,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Impl\/BasicTypes.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Impl\/BasicTypes.swift",
       "kind": "BooleanLiteral",
       "offset": 6082,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Error.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Error.swift",
       "kind": "StringLiteral",
       "offset": 1486,
       "length": 13,
       "value": "\"Call failed\""
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Events.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Events.swift",
       "kind": "StringLiteral",
       "offset": 10294,
       "length": 8,
       "value": "\"events\""
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Events.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Events.swift",
       "kind": "StringLiteral",
       "offset": 11364,
       "length": 8,
       "value": "\"events\""
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Geospatial.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Geospatial.swift",
       "kind": "Array",
       "offset": 5272,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/List.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/List.swift",
       "kind": "IntegerLiteral",
-      "offset": 10511,
+      "offset": 10509,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/List.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/List.swift",
       "kind": "IntegerLiteral",
-      "offset": 11167,
+      "offset": 11165,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Map.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Map.swift",
       "kind": "BooleanLiteral",
       "offset": 11759,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Map.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Map.swift",
       "kind": "BooleanLiteral",
       "offset": 12541,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/MongoClient.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/MongoClient.swift",
       "kind": "IntegerLiteral",
       "offset": 3924,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/MongoClient.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/MongoClient.swift",
       "kind": "Array",
       "offset": 3982,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/MongoClient.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/MongoClient.swift",
       "kind": "BooleanLiteral",
       "offset": 6871,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/MongoClient.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/MongoClient.swift",
       "kind": "BooleanLiteral",
       "offset": 6938,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/MongoClient.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/MongoClient.swift",
       "kind": "Array",
       "offset": 7902,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/MongoClient.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/MongoClient.swift",
       "kind": "BooleanLiteral",
       "offset": 7949,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/MongoClient.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/MongoClient.swift",
       "kind": "BooleanLiteral",
       "offset": 8016,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/MongoClient.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/MongoClient.swift",
       "kind": "BooleanLiteral",
       "offset": 9118,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/MongoClient.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/MongoClient.swift",
       "kind": "BooleanLiteral",
       "offset": 9183,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/MongoClient.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/MongoClient.swift",
       "kind": "BooleanLiteral",
       "offset": 21693,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/MongoClient.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/MongoClient.swift",
       "kind": "BooleanLiteral",
       "offset": 22809,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/PersistedProperty.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/PersistedProperty.swift",
       "kind": "BooleanLiteral",
       "offset": 18198,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/PersistedProperty.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/PersistedProperty.swift",
       "kind": "BooleanLiteral",
       "offset": 18221,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/PersistedProperty.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/PersistedProperty.swift",
       "kind": "BooleanLiteral",
       "offset": 18540,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/PersistedProperty.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/PersistedProperty.swift",
       "kind": "BooleanLiteral",
       "offset": 18563,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Projection.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Projection.swift",
       "kind": "Array",
       "offset": 31872,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Projection.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Projection.swift",
       "kind": "IntegerLiteral",
       "offset": 36347,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "IntegerLiteral",
       "offset": 1132,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "IntegerLiteral",
       "offset": 1243,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "BooleanLiteral",
       "offset": 3008,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "BooleanLiteral",
       "offset": 28170,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "BooleanLiteral",
       "offset": 28715,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "Array",
       "offset": 29233,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "Array",
       "offset": 29628,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "Array",
       "offset": 30069,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "Array",
       "offset": 30470,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "Array",
       "offset": 30856,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "Array",
       "offset": 31251,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "Array",
       "offset": 31631,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "Array",
       "offset": 32032,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "Array",
       "offset": 32422,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "Array",
       "offset": 32833,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "StringLiteral",
       "offset": 38596,
       "length": 4,
       "value": "\"||\""
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "StringLiteral",
       "offset": 38620,
       "length": 4,
       "value": "\"&&\""
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "StringLiteral",
       "offset": 38646,
       "length": 4,
       "value": "\"==\""
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "StringLiteral",
       "offset": 38675,
       "length": 4,
       "value": "\"!=\""
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "StringLiteral",
       "offset": 38704,
       "length": 3,
       "value": "\"<\""
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "StringLiteral",
       "offset": 38737,
       "length": 4,
       "value": "\"<=\""
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "StringLiteral",
       "offset": 38769,
       "length": 3,
       "value": "\">\""
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "StringLiteral",
       "offset": 38805,
       "length": 4,
       "value": "\">=\""
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "StringLiteral",
       "offset": 38830,
       "length": 4,
       "value": "\"IN\""
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "StringLiteral",
       "offset": 38859,
       "length": 10,
       "value": "\"CONTAINS\""
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "StringLiteral",
       "offset": 38896,
       "length": 12,
       "value": "\"BEGINSWITH\""
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "StringLiteral",
       "offset": 38933,
       "length": 10,
       "value": "\"ENDSWITH\""
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "StringLiteral",
       "offset": 38964,
       "length": 6,
       "value": "\"LIKE\""
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "IntegerLiteral",
       "offset": 39687,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "IntegerLiteral",
       "offset": 44401,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Query.swift",
       "kind": "IntegerLiteral",
       "offset": 44458,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Realm.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Realm.swift",
       "kind": "Array",
       "offset": 12514,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Realm.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Realm.swift",
       "kind": "Array",
       "offset": 15747,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Realm.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Realm.swift",
       "kind": "BooleanLiteral",
       "offset": 21966,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Realm.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Realm.swift",
       "kind": "IntegerLiteral",
       "offset": 23851,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Realm.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Realm.swift",
       "kind": "IntegerLiteral",
       "offset": 24412,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Realm.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Realm.swift",
       "kind": "IntegerLiteral",
       "offset": 24774,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Realm.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Realm.swift",
       "kind": "StringLiteral",
       "offset": 52494,
       "length": 31,
       "value": "\"RLMRealmDidChangeNotification\""
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Realm.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Realm.swift",
       "kind": "StringLiteral",
       "offset": 53197,
       "length": 37,
       "value": "\"RLMRealmRefreshRequiredNotification\""
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Realm.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Realm.swift",
       "kind": "StringLiteral",
       "offset": 63278,
       "length": 73,
       "value": "\"asyncWrite() can only be called on main thread or actor-isolated Realms\""
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Realm.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Realm.swift",
       "kind": "BooleanLiteral",
       "offset": 63575,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Realm.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Realm.swift",
       "kind": "BooleanLiteral",
       "offset": 63993,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Realm.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Realm.swift",
       "kind": "StringLiteral",
       "offset": 64970,
       "length": 75,
       "value": "\"asyncRefresh() can only be called on main thread or actor-isolated Realms\""
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Realm.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Realm.swift",
       "kind": "BooleanLiteral",
       "offset": 65139,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Realm.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Realm.swift",
       "kind": "BooleanLiteral",
       "offset": 65284,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/RealmCollection.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/RealmCollection.swift",
       "kind": "BooleanLiteral",
       "offset": 34723,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/RealmCollection.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/RealmCollection.swift",
       "kind": "BooleanLiteral",
       "offset": 38840,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/RealmCollection.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/RealmCollection.swift",
       "kind": "BooleanLiteral",
       "offset": 39673,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/RealmCollection.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/RealmCollection.swift",
       "kind": "BooleanLiteral",
       "offset": 40672,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/RealmCollection.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/RealmCollection.swift",
       "kind": "BooleanLiteral",
       "offset": 41615,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/RealmCollection.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/RealmCollection.swift",
       "kind": "BooleanLiteral",
       "offset": 66478,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Impl\/RealmCollectionImpl.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Impl\/RealmCollectionImpl.swift",
       "kind": "StringLiteral",
-      "offset": 7912,
+      "offset": 7910,
       "length": 61,
       "value": "\"Change notifications are only supported for managed objects\""
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/RealmConfiguration.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/RealmConfiguration.swift",
       "kind": "StringLiteral",
       "offset": 4254,
       "length": 15,
       "value": "\"default.realm\""
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/RealmConfiguration.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/RealmConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 4285,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/RealmConfiguration.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/RealmConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 4498,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/RealmConfiguration.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/RealmConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 4549,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/RealmConfiguration.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/RealmConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 4668,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/RealmConfiguration.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/RealmConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 8127,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/RealmConfiguration.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/RealmConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 8217,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/RealmConfiguration.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/RealmConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 9374,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/RealmConfiguration.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/RealmConfiguration.swift",
       "kind": "BooleanLiteral",
       "offset": 13042,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/RealmKeyedCollection.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/RealmKeyedCollection.swift",
       "kind": "BooleanLiteral",
       "offset": 20688,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Results.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Results.swift",
       "kind": "StringLiteral",
-      "offset": 7755,
+      "offset": 7751,
       "length": 72,
       "value": "\"`subscribe` can only be called on main thread or actor-isolated Realms\""
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Results.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Results.swift",
       "kind": "IntegerLiteral",
-      "offset": 8235,
+      "offset": 8231,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Impl\/SchemaDiscovery.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Impl\/SchemaDiscovery.swift",
       "kind": "BooleanLiteral",
       "offset": 3103,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Impl\/SchemaDiscovery.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Impl\/SchemaDiscovery.swift",
       "kind": "BooleanLiteral",
       "offset": 3137,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/SortDescriptor.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/SortDescriptor.swift",
       "kind": "BooleanLiteral",
       "offset": 1833,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/SortDescriptor.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/SortDescriptor.swift",
       "kind": "BooleanLiteral",
       "offset": 2275,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/SwiftUI.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/SwiftUI.swift",
       "kind": "BooleanLiteral",
       "offset": 10196,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/SwiftUI.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/SwiftUI.swift",
       "kind": "StringLiteral",
       "offset": 10917,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/SwiftUI.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/SwiftUI.swift",
       "kind": "Array",
       "offset": 27887,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/SwiftUI.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/SwiftUI.swift",
       "kind": "Array",
       "offset": 29730,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/SwiftUI.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/SwiftUI.swift",
       "kind": "Array",
       "offset": 30784,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/SwiftUI.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/SwiftUI.swift",
       "kind": "Array",
       "offset": 32968,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/SwiftUI.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/SwiftUI.swift",
       "kind": "Array",
       "offset": 34824,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/SwiftUI.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/SwiftUI.swift",
       "kind": "Array",
       "offset": 36587,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/SwiftUI.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/SwiftUI.swift",
       "kind": "Array",
       "offset": 38271,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/SwiftUI.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/SwiftUI.swift",
       "kind": "Array",
       "offset": 39865,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/SwiftUI.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/SwiftUI.swift",
       "kind": "Array",
       "offset": 41548,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/SwiftUI.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/SwiftUI.swift",
       "kind": "Array",
       "offset": 43189,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/SwiftUI.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/SwiftUI.swift",
       "kind": "BooleanLiteral",
       "offset": 63220,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Sync.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Sync.swift",
       "kind": "BooleanLiteral",
       "offset": 35391,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Sync.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Sync.swift",
       "kind": "BooleanLiteral",
       "offset": 36493,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Sync.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Sync.swift",
       "kind": "BooleanLiteral",
       "offset": 55107,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Sync.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Sync.swift",
       "kind": "BooleanLiteral",
       "offset": 57503,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Sync.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Sync.swift",
       "kind": "BooleanLiteral",
       "offset": 57687,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/SyncSubscription.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/SyncSubscription.swift",
       "kind": "BooleanLiteral",
       "offset": 17513,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/SyncSubscription.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/SyncSubscription.swift",
       "kind": "IntegerLiteral",
       "offset": 19520,
       "length": 2,
       "value": "-1"
     },
     {
-      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.8xriJqfIFh\/src\/Pods\/RealmSwift\/RealmSwift\/Util.swift",
+      "filePath": "\/var\/folders\/tz\/2wpdwc2139q7_97z7_w345c00000gp\/T\/tmp.49lFG2O0ef\/src\/Pods\/RealmSwift\/RealmSwift\/Util.swift",
       "kind": "StringLiteral",
       "offset": 1894,
       "length": 7,
