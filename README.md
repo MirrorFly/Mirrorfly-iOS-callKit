@@ -370,9 +370,6 @@ func loadCallLog() {
     callLogQuery.getCallLog { isSuccess, logs, _ in            // local database
         print(isSuccess, logs?.count ?? 0)
     }
-    callLogQuery.fetchAndPersistFromServer { isSuccess, logs, _ in  // refresh from server
-        print(isSuccess, logs?.count ?? 0)
-    }
 }
 
 func searchCallLog(_ text: String) {
