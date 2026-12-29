@@ -112,7 +112,7 @@ final class CallEvents: FlyCallDelegate {
     func didActiveParticipants(participant: [CallParticipant]) { /* build the call screen */ }
     func didParticipantConnected(participant: CallParticipant) { /* add a tile */ }
     func didParticipantDisConnected(participant: CallParticipant) { /* remove a tile */ }
-    func didFailure(error: FlyCallException) { print(error.message) }
+    func didFailure(error: FlyCallException) { /* handle the failure */ }
     func didCallSwitch(action: CallSwitchAction, fromUser: String, toUser: String) { /* audio to video */ }
     func didRoomIsRecording(isRecording: Bool, participant: CallParticipant?, status: String?) { }
 }
@@ -134,12 +134,10 @@ import MirrorFlyCallKit
 
 func startCall(to userId: String, video: Bool) {
     let params = FlySingleCallParams(calleeId: userId, isCameraEnabled: video, isMicrophoneEnabled: true)
-    FlyCallManager.makeCall(flyCallParams: params) { isSuccess, participants, error in
+    FlyCallManager.makeCall(flyCallParams: params) { isSuccess, participants, _ in
         DispatchQueue.main.async {
             if isSuccess {
                 // open your call screen with `participants`
-            } else {
-                print(error?.message ?? "Call failed")
             }
         }
     }
@@ -210,14 +208,14 @@ import MirrorFlyCallKit
 func startGroupCall(userIds: [String], groupId: String, video: Bool) {
     let params = FlyGroupCallParams(calleeIdList: userIds, groupId: groupId,
                                     isCameraEnabled: video, isMicrophoneEnabled: true)
-    FlyCallManager.makeGroupCall(flyCallParams: params) { isSuccess, _, error in
-        if !isSuccess { print(error?.message ?? "Group call failed") }
+    FlyCallManager.makeGroupCall(flyCallParams: params) { isSuccess, _, _ in
+        // update your call screen
     }
 }
 
 func invite(userIds: [String]) {
-    FlyCallManager.inviteParticipants(inviteUserList: userIds) { isSuccess, _, error in
-        if !isSuccess { print(error?.message ?? "Invite failed") }
+    FlyCallManager.inviteParticipants(inviteUserList: userIds) { isSuccess, _, _ in
+        // update your call screen
     }
 }
 ```
@@ -231,7 +229,9 @@ import MirrorFlyCallKit
 
 func createMeeting() {
     FlyCallManager.createMeetLink { joinUri, error in
-        if let error { print(error.message) } else { print(joinUri) }
+        if error == nil {
+            // share `joinUri`
+        }
     }
 }
 ```
@@ -243,15 +243,15 @@ import MirrorFlyCallKit
 
 // Step 1: look up the call behind a link (who is already in it).
 func previewCall(link: String) {
-    FlyCallManager.subscribeCallEvent(callLink: link) { isSuccess, participants, error in
-        if !isSuccess { print(error?.message ?? "Invalid link") }
+    FlyCallManager.subscribeCallEvent(callLink: link) { isSuccess, participants, _ in
+        // show who is in the call
     }
 }
 
 // Step 2: join.
 func join(microphone: Bool, camera: Bool) {
-    FlyCallManager.joinLink(isMicrophoneEnabled: microphone, isCameraEnabled: camera) { isSuccess, _, error in
-        if !isSuccess { print(error?.message ?? "Join failed") }
+    FlyCallManager.joinLink(isMicrophoneEnabled: microphone, isCameraEnabled: camera) { isSuccess, _, _ in
+        // update your call screen
     }
 }
 ```
@@ -315,9 +315,7 @@ import MirrorFlyCallKit
 
 func startSharing() {
     guard FlyCallManager.canStartLocalScreenShare() else { return }
-    FlyCallManager.startScreenCapture { result in
-        if case .failure(let error) = result { print(error.message) }
-    }
+    FlyCallManager.startScreenCapture()
 }
 
 func stopSharing() {
@@ -345,14 +343,14 @@ import MirrorFlyCallKit
 
 func startRecording() {
     guard FlyCallManager.canStartCallRecording() else { return }
-    FlyCallManager.startCallRecording { isSuccess, error in
-        if !isSuccess { print(error?.message ?? "Recording failed") }
+    FlyCallManager.startCallRecording { isSuccess, _ in
+        // update the recording indicator
     }
 }
 
 func stopRecording() {
-    FlyCallManager.stopCallRecording { isSuccess, error in
-        if !isSuccess { print(error?.message ?? "Could not stop recording") }
+    FlyCallManager.stopCallRecording { isSuccess, _ in
+        // update the recording indicator
     }
 }
 ```
@@ -369,8 +367,8 @@ let callLogQuery = FetchCallLogHistoryQuery(
     param: FlyCallLogParam(lastSyncTime: 0, direction: .backward, limit: 20))
 
 func loadCallLog() {
-    callLogQuery.getCallLog { isSuccess, logs, error in            // local database
-        print(isSuccess, logs?.count ?? 0, error?.message ?? "")
+    callLogQuery.getCallLog { isSuccess, logs, _ in            // local database
+        print(isSuccess, logs?.count ?? 0)
     }
     callLogQuery.fetchAndPersistFromServer { isSuccess, logs, _ in  // refresh from server
         print(isSuccess, logs?.count ?? 0)
@@ -383,11 +381,6 @@ func searchCallLog(_ text: String) {
 
 func deleteCallLog(ids: [Int64]) {
     callLogQuery.deleteCallLog(callIds: ids, clearAll: false)
-}
-
-func markAllRead() {
-    callLogQuery.updateSeenStatusForCallLog(markAll: true)
-    FlyCallManager.removeMissedCallCount()
 }
 ```
 
