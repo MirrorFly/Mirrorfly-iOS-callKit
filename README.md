@@ -1,4 +1,4 @@
-# MirrorFlyCallKit 2.0.2
+# MirrorFlyCallKit 2.0.3-beta.1
 
 Binary Swift package of the MirrorFly call SDK for iOS. No source code is included.
 
@@ -17,21 +17,17 @@ Binary Swift package of the MirrorFly call SDK for iOS. No source code is includ
 
 | Framework | Version | Purpose |
 |---|---|---|
-| MirrorFlyCallKit | 2.0.2 | Call SDK |
+| MirrorFlyCallKit | 2.0.3 | Call SDK |
 | Realm | 10.54.6 | Call log database |
 | RealmSwift | 10.54.6 | Call log database |
 | LiveKitWebRTC | 1.0 | WebRTC |
 | RustLiveKitUniFFI | - | Headers required by MirrorFlyCallKit |
 
-`xcframeworks/` holds the frameworks used by a local package. `zips/` holds the same frameworks
-compressed, for hosting on a server.
+Xcode downloads the frameworks from this version's release and verifies their checksums.
 
 ## Checking the version
 
-```bash
-/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' \
-  xcframeworks/MirrorFlyCallKit.xcframework/ios-arm64/MirrorFlyCallKit.framework/Info.plist
-```
+The package version is shown in Xcode under Package Dependencies.
 
 ## Note
 

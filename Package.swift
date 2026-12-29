@@ -9,11 +9,11 @@ let package = Package(
         .library(name: "MirrorFlyCallKit", targets: ["MirrorFlyCallKit", "Realm", "RealmSwift", "LiveKitWebRTC", "RustLiveKitUniFFI"])
     ],
     targets: [
-        .binaryTarget(name: "MirrorFlyCallKit", path: "xcframeworks/MirrorFlyCallKit.xcframework"),
-        .binaryTarget(name: "Realm", path: "xcframeworks/Realm.xcframework"),
-        .binaryTarget(name: "RealmSwift", path: "xcframeworks/RealmSwift.xcframework"),
-        .binaryTarget(name: "LiveKitWebRTC", path: "xcframeworks/LiveKitWebRTC.xcframework"),
-        .binaryTarget(name: "RustLiveKitUniFFI", path: "xcframeworks/RustLiveKitUniFFI.xcframework"),
+        .binaryTarget(name: "MirrorFlyCallKit", url: "https://github.com/MirrorFly/Mirrorfly-iOS-callKit/releases/download/2.0.3-beta.1/MirrorFlyCallKit.xcframework.zip", checksum: "2204c66825210e063529aa2bed2adc034fe95f401f176abb43ac4bd10b10156e"),
+        .binaryTarget(name: "Realm", url: "https://github.com/MirrorFly/Mirrorfly-iOS-callKit/releases/download/2.0.3-beta.1/Realm.xcframework.zip", checksum: "6b032f63c20ea9eff3cc2c46e261ac55c62c596c573a6cb323603120f11d7a7e"),
+        .binaryTarget(name: "RealmSwift", url: "https://github.com/MirrorFly/Mirrorfly-iOS-callKit/releases/download/2.0.3-beta.1/RealmSwift.xcframework.zip", checksum: "5565003fae8ec234db4b4ac45bddf7259c86a542e0a080a04837ce2ff3f4e174"),
+        .binaryTarget(name: "LiveKitWebRTC", url: "https://github.com/MirrorFly/Mirrorfly-iOS-callKit/releases/download/2.0.3-beta.1/LiveKitWebRTC.xcframework.zip", checksum: "49fa487e0cd57c2ee59fd531b28f6523f887c29041b9faefe4f6d3d8d41d063d"),
+        .binaryTarget(name: "RustLiveKitUniFFI", url: "https://github.com/MirrorFly/Mirrorfly-iOS-callKit/releases/download/2.0.3-beta.1/RustLiveKitUniFFI.xcframework.zip", checksum: "057287d0a85835bc3c3f591574263f3ed77d67180640e282b8c213b6bbec4db4"),
 
     ]
 )
